@@ -24,3 +24,15 @@ header a:hover {
 header nav {
   padding: 3%;
 }
+
+/* Spread the nav links out evenly and keep each one on a single line */
+.navigation-links .row {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+
+.navigation-links a {
+  flex: 0 0 auto;
+  max-width: none;
+  white-space: nowrap;
+}
