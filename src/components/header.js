@@ -47,7 +47,7 @@ const Header = () => {
               </a>
               <a
                 className="col-xs-2"
-                href="http://wereonlyalittlelost.com/"
+                href="http://wereonlyalittlelost.com/?utm_source=personal_site"
                 target="_blank"
                 rel="noopener noreferrer"
               >
